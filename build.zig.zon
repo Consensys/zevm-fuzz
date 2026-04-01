@@ -4,6 +4,12 @@
     .version = "0.1.0",
     .paths = .{""},
     .dependencies = .{
+        // To fuzz against a local branch, use a path dependency:
+        //   .zevm = .{ .path = "../zevm" },
+        //
+        // To fuzz against a specific release from https://github.com/consensys/zevm,
+        // run: zig fetch --save https://github.com/consensys/zevm/archive/refs/tags/vX.Y.Z.tar.gz
+        // then replace the entry below with the url+hash pair that zig fetch writes.
         .zevm = .{
             .path = "../zevm",
         },
