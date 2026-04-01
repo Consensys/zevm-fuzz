@@ -1,0 +1,6 @@
+zig-out/
+zig-cache/
+.zig-cache/
+zevm-fuzz
+zevm-fuzz.dSYM/
+findings/

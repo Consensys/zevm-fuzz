@@ -1,0 +1,11 @@
+.{
+    .name = .zevm_fuzz,
+    .fingerprint = 0xb369598f22de08e6,
+    .version = "0.1.0",
+    .paths = .{""},
+    .dependencies = .{
+        .zevm = .{
+            .path = "../zevm",
+        },
+    },
+}
